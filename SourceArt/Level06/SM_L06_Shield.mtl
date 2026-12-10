@@ -1,0 +1,14 @@
+newmtl Frame
+Kd .05 .10 .15
+
+newmtl CyanEdge
+Kd .08 .62 1
+
+newmtl Plate
+Kd .12 .26 .37
+
+newmtl Visor
+Kd .2 .55 .68
+
+newmtl Grip
+Kd .08 .10 .13

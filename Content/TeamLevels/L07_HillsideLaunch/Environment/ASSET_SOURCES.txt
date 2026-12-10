@@ -18,5 +18,5 @@ Imported as editable UE4.27 assets with 2K texture limits, custom materials,
 generated distance LODs and non-colliding vegetation. Material adjustments
 and level placement are local to Level 07. The protagonist is unchanged.
 
-This folder contains the assets used by /Game/StrangeRooms/Room06.
+This folder contains the assets used by /Game/RogueEscape/Room06.
 Use Unreal's Migrate command with its dependency selection when merging.
